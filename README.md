@@ -1,50 +1,41 @@
-# Pramodh S
+### `~ $ whoami`
 
-C++ developer. Systems programming and performance.
-Status: open to C++ internship roles.
+```text
+pramodh s — c++ developer. systems programming and performance.
+status      open to c++ internship roles
+platform    linux
+standard    c++17 / c++20
+```
 
-## Overview
+### `~ $ ls projects`
 
-| Field        | Value                                      |
-|--------------|--------------------------------------------|
-| Focus        | C++, systems programming                   |
-| Standard     | C++17 / C++20                              |
-| Platform     | Linux                                      |
-| Status       | Open to C++ internship roles               |
+<table>
+<thead><tr><th align="left">Project</th><th align="left">About</th><th align="left">Language</th></tr></thead>
+<tbody>
+<tr><td align="left"><a href="https://github.com/YOUR_USERNAME/lua-interpreter">lua-interpreter</a></td><td align="left">Interpreter for Lua, built from scratch (in progress: lexer)</td><td align="left">C++</td></tr>
+<tr><td align="left"><a href="https://github.com/YOUR_USERNAME/social-media-backend">social-media-backend</a></td><td align="left">REST backend for a social media app, built with FastAPI</td><td align="left">Python</td></tr>
+</tbody>
+</table>
 
-## Languages
+### `~ $ cat stack.txt`
 
-| Language | Usage                       |
-|----------|-----------------------------|
-| C++      | Primary                     |
-| C        | Systems / low-level         |
-| Python   | Scripting, backend (FastAPI)|
+```text
+languages    c++ (primary), c (low-level), python (scripting, backend)
+build        cmake, make
+debugging    gdb
+vcs          git
+environment  linux, bash
+```
 
-## Toolchain
+### `~ $ cat now.txt`
 
-| Category      | Tools            |
-|---------------|------------------|
-| Build         | CMake, Make      |
-| Debugging     | GDB              |
-| Version control | Git            |
-| Environment   | Linux, Bash      |
+```text
+- strengthening c++ fundamentals: memory management, data structures, concurrency
+- building projects and solving problems
+```
 
-## Projects
+### `~ $ contact`
 
-| Name                                | Language | Description                              |
-|-------------------------------------|----------|------------------------------------------|
-| [project-name](link)                | C++      | One line: what it does, key concepts used|
-| [project-name](link)                | C++      | One line: what it does                   |
-| [social-media-backend](link)        | Python   | REST backend built with FastAPI          |
+<a href="https://github.com/Pram018">GitHub</a> · <a href="https://linkedin.com/in/pramodh-s-801038304">LinkedIn</a> · <a href="mailto:pramodhs316@gmail.com">Email</a>
 
-## Current Work
-
-- Strengthening C++ fundamentals: memory management, data structures, concurrency
-- Building projects and solving problems
-
-## Contact
-
-| Platform | Link                                                   |
-|----------|--------------------------------------------------------|
-| LinkedIn | [pramodh-s-801038304](https://linkedin.com/in/pramodh-s-801038304) |
-| Email    | pramodhs316@gmail.com                                  |
+<sub>Plain Terminal</sub>
