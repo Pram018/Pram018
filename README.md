@@ -12,7 +12,7 @@ standard    c++17 / c++20
 <table>
 <thead><tr><th align="left">Project</th><th align="left">About</th><th align="left">Language</th></tr></thead>
 <tbody>
-<tr><td align="left"><a href="https://github.com/YOUR_USERNAME/lua-interpreter">lua-interpreter</a></td><td align="left">Interpreter for Lua, built from scratch (in progress: lexer)</td><td align="left">C++</td></tr>
+<tr><td align="left"><a href="https://github.com/Pram018/Pilot">Pilot-interpreter</a></td><td align="left">An Interpreted language, built from scratch (in progress: lexer)</td><td align="left">C++</td></tr>
 <tr><td align="left"><a href="https://github.com/YOUR_USERNAME/social-media-backend">social-media-backend</a></td><td align="left">REST backend for a social media app, built with FastAPI</td><td align="left">Python</td></tr>
 </tbody>
 </table>
